@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F7FD5,50:86A8E7,100:91EAE4&height=190&section=header&text=Sri%20Charan%20Reddy&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="Sri Charan Reddy" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=86A8E7&center=true&vCenter=true&width=560&lines=Building+small+apps+for+real+problems;Innovatage+2026+winner+%F0%9F%8F%86;Open+source+when+it+helps;Hyderabad%2C+India" alt="Typing intro" />
-</p>
-
 ## Hey, I'm Charan 👋
 
 Second-year CSE student at ACE Engineering College, Hyderabad.
@@ -45,5 +37,3 @@ I build with AI tools to move fast, and I still test and review every build befo
 Always up for open source work.
 
 <a href="https://www.linkedin.com/in/sri-charan-reddy-musukula-7a6bb2337/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:musukulasricharanreddy@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:91EAE4,50:86A8E7,100:7F7FD5&height=110&section=footer" alt="" width="100%" />
