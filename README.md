@@ -32,5 +32,5 @@ I build with AI tools to move fast, and I still test and review every build befo
 
 TypeScript · Next.js · React · Python · Kotlin · Tailwind · Gemini · Vercel
 
-Always up for open source work or a good hackathon team.
+Always up for open source work.
 [LinkedIn](https://www.linkedin.com/in/sri-charan-reddy-musukula-7a6bb2337/) · musukulasricharanreddy@gmail.com
