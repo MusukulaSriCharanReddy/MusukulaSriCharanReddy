@@ -30,7 +30,10 @@ I build with AI tools to move fast, and I still test and review every build befo
 
 ### Tools I reach for
 
-TypeScript · Next.js · React · Python · Kotlin · Tailwind · Gemini · Vercel
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,kotlin,tailwind,html,css,git,github,vercel&perline=13" alt="Tech stack" /></a>
+
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /> <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
 
 Always up for open source work.
-[LinkedIn](https://www.linkedin.com/in/sri-charan-reddy-musukula-7a6bb2337/) · musukulasricharanreddy@gmail.com
+
+<a href="https://www.linkedin.com/in/sri-charan-reddy-musukula-7a6bb2337/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:musukulasricharanreddy@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
