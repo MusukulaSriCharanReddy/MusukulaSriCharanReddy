@@ -11,16 +11,16 @@ Built with our team lead, [Sunil Dehru](https://github.com/sunildehru).
 
 ### Things I've made
 
-🚆 **[BestVay](https://github.com/MusukulaSriCharanReddy/BestVay)**
+🚆 **[BestVay](https://github.com/MusukulaSriCharanReddy/BestVay)**<br>
 Train apps stop at the station. BestVay plans the whole trip: the station near you, the right train, when to leave home, and what to do when you get there. [Try it](https://bestvay-india.vercel.app)
 
-🛕 **[Pradakshina Tracker](https://github.com/MusukulaSriCharanReddy/pradakshina-tracker)**
+🛕 **[Pradakshina Tracker](https://github.com/MusukulaSriCharanReddy/pradakshina-tracker)**<br>
 Walk around the temple, your phone counts the rounds. No clicker, no losing count at 74. [Try it](https://pradakshina-tracker-steel.vercel.app)
 
-📡 **[Resume Radar](https://github.com/MusukulaSriCharanReddy/resume-radar)** · open source
+📡 **[Resume Radar](https://github.com/MusukulaSriCharanReddy/resume-radar)** · open source<br>
 Paste a job post and your resume, and see exactly what's missing for that job. Everything runs in your browser. [Try it](https://musukulasricharanreddy.github.io/resume-radar/)
 
-🔨 **[readmesmith](https://github.com/MusukulaSriCharanReddy/readmesmith)** · open source
+🔨 **[readmesmith](https://github.com/MusukulaSriCharanReddy/readmesmith)** · open source<br>
 Point it at a repo, get a README. Works with OpenAI, Claude, Ollama, or no AI at all.
 
 ### How I work
